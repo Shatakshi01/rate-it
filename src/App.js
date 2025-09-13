@@ -1,9 +1,15 @@
-import React from 'react';
+
 import './App.css';
+import RateItHeader from './components/RateItHeader/RateItHeader';
+import ReviewSection from './components/ReviewSection/ReviewSection';
+
 
 function App() {
   return (
-    <h1>Welcome to Rateit</h1>
+    <div>
+     <RateItHeader/>
+     <ReviewSection/>
+    </div>
   );
 }
 
